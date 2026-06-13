@@ -1,0 +1,46 @@
+SYNTHETIC EXAMPLE — not real data. Illustrates the morning email sent by
+daily_summary.py for a hypothetical child ("Avery"). The "Poop Alert" section
+only appears when 3+ days have passed with no poo logged.
+
+Subject: Avery Morning Handoff — Friday, April 11
+From:    you@gmail.com
+To:      you@gmail.com, grandma@example.com
+
+NOTES
+From Grandma <grandma@example.com>:
+  Picking Avery up at noon today instead of 3.
+  She was a little congested last night — keep an eye on it.
+
+---
+
+WAKE-UP
+Avery woke up at 6:42 AM MT (after 10h 38m of sleep)
+
+---
+
+MORNING BOTTLE
+Formula · 6 oz · logged at 7:05 AM MT
+
+---
+
+LAST DIAPER
+Pee + poo · logged at 7:20 AM MT
+
+---
+
+SOLIDS
+Oatmeal cereal, banana · logged at 8:15 AM MT
+
+---
+
+POOP ALERT
+No poop logged in 3 days.
+Last poo: Tuesday, April 8 at 6:50 PM MT
+
+Consider offering some fiber-rich foods today:
+  • Pureed prunes or a small amount of prune juice
+  • Pureed pears or peaches
+  • Pureed peas
+  • Pureed sweet potato
+  • Oatmeal cereal
+  • Pureed avocado
